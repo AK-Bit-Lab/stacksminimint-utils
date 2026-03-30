@@ -1,0 +1,20 @@
+{
+  "name": "stacksminimint-utils",
+  "version": "0.1.0",
+  "description": "Utility functions and helpers for StacksMinimint ecosystem",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["stacks", "nft", "utils", "helpers", "minimint"],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdekunleBamz/stacksminimint-utils.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
