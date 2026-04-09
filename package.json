@@ -1,6 +1,6 @@
 {
   "name": "stacksminimint-utils",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Utility functions and helpers for StacksMinimint ecosystem",
   "main": "index.js",
   "types": "index.d.ts",
@@ -18,8 +18,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AdekunleBamz/stacksminimint-utils.git"
+    "url": "git+https://github.com/AdekunleBamz/StacksMinimint.git"
   },
+  "bugs": {
+    "url": "https://github.com/AdekunleBamz/StacksMinimint/issues"
+  },
+  "homepage": "https://github.com/AdekunleBamz/StacksMinimint#readme",
   "publishConfig": {
     "access": "public"
   }
